@@ -1,3 +1,3 @@
 Welcome to the TCalc wiki
 
-Documentation to appear here.
+TCalc is a work in progress.
